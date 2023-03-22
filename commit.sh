@@ -1,7 +1,8 @@
 git add ./
 git commit -am "commit";
+git push
 cp *.md ../
-cp commit.sh ../
 cd ../;
 git add ./*.md
 git commit -am "commit";
+git push
