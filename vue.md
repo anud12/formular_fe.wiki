@@ -1,4 +1,3 @@
-## Vue
 * why vue?
 * pain points vue 2
 * good things about vue 3
