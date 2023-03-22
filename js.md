@@ -1,4 +1,3 @@
-## JS
 * > Promises
     * > `finally`
     * > `all`
