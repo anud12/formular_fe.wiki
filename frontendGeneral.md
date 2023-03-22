@@ -1,4 +1,3 @@
-## Frontend General
 * Graphql? propria noastra baza de date
 * Mobile first or Desktop first design?
 * Ce se intampla cand scriu in url `http://www.google.com`
